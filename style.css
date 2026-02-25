@@ -1,0 +1,39 @@
+/* 2-Link Tilk Prism */
+
+@import url('https://fonts.googleapis.com/css2?family=Tilt+Prism&display=swap');
+/* 3 local font ribea */
+@font-face {
+    font-family: "Ribeye";
+    
+    src: url("./fonts/Ribeye-Regular.ttf");
+}
+
+.f1 {
+
+    font-family: "Open Sans", sans-serif;
+}
+.f2 {
+    font-family: "Tilt Prism", sans-serif;
+}
+.f3 {
+    font-family: "Ribeye", sans-serif;
+}
+/* Font aweson icon */
+.itms {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+.fa-yotube {
+    color: red;
+    font-size: 22px;
+}
+.fa-instagram {
+    color: orangered;
+    font-style: 22px;
+}
+.fa-twitter {
+    color: dodgerblue;
+    font-size: 22px;
+}
